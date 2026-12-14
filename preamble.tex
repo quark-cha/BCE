@@ -1,0 +1,44 @@
+% PREÁMBULO - Comandos que van ANTES de \begin{document}
+
+\usepackage[spanish]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{fontspec}
+
+% Fuente principal
+\setmainfont{Noto Sans}
+
+% Fuente para emojis a color
+\newfontfamily\emoji{Segoe UI Emoji}
+
+% Configuración de hyperref
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=red,
+    citecolor=green
+}
+
+% Configuración de listings
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single
+}
+
+% Configuración de página
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\thepage}
+\lhead{\leftmark}
+
+% Ajuste para fancyhdr
+\setlength{\headheight}{15pt}

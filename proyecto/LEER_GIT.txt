@@ -1,0 +1,12 @@
+BCE — GESTIÓN LOCAL DE GIT
+Autor del material original: Víctor Estrada Díaz.
+https://estradad.es/ — https://estradad.es/licencia.php
+
+Abrir proyecto/git.bat. El gestor comprueba la raíz y el destino del proyecto.
+Guardar cambios locales y enviarlos a GitHub son operaciones separadas.
+Las configuraciones de acceso, credenciales, entornos, registros, paquetes y
+copias generadas quedan excluidos. Los cambios se revisan antes de enviarlos.
+PUBLICAR es el motor externo que convierte los Markdown en PDF y otros formatos.
+publica.py de la raíz conserva las salidas en las carpetas del proyecto.
+Las credenciales se configuran fuera de BCE; no se guardan en este repositorio.
+config.json contiene metadatos de publicación, no claves de acceso.
